@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "name": "Michael Anderson",
+    "gender": "Male",
+    "salary": "75000",
+    "startDate": "2022-03-15",
+    "department": "IT",
+    "notes": "Senior Backend Developer"
+  },
+  {
+    "id": "2",
+    "name": "Sophia Martinez",
+    "gender": "Female",
+    "salary": "82000",
+    "startDate": "2021-07-10",
+    "department": "HR",
+    "notes": "HR Manager"
+  },
+  {
+    "id": "3",
+    "name": "Daniel Thompson",
+    "gender": "Male",
+    "salary": "68000",
+    "startDate": "2023-01-05",
+    "department": "Finance",
+    "notes": "Accounts Specialist"
+  }
+]

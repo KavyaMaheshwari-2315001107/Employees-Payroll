@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Payroll Dashboard</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Employee Payroll Dashboard</h2>
+
+  <div class="top-bar">
+    <a href="/add" class="add-btn">+ Add Employee</a>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Gender</th>
+        <th>Department</th>
+        <th>Salary</th>
+        <th>Start Date</th>
+        <th>Notes</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% employees.forEach(emp => { %>
+        <tr>
+          <td><%= emp.name %></td>
+          <td><%= emp.gender %></td>
+          <td><%= emp.department %></td>
+          <td>$ <%= emp.salary %></td>
+          <td><%= emp.startDate %></td>
+          <td><%= emp.notes %></td>
+          <td class="action-cell">
+            <a href="/edit/<%= emp.id %>">
+              <button class="edit-btn">Edit</button>
+            </a>
+            <form action="/delete/<%= emp.id %>?_method=DELETE" method="POST">
+              <button class="delete-btn">Delete</button>
+            </form>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>

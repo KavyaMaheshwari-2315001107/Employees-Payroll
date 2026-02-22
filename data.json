@@ -25,5 +25,14 @@
     "startDate": "2023-01-05",
     "department": "Finance",
     "notes": "Accounts Specialist"
+  },
+  {
+    "id": "1771774349088",
+    "name": "kavya",
+    "gender": "Female",
+    "salary": "70000",
+    "startDate": "2026-02-03",
+    "department": "cs",
+    "notes": "mj"
   }
 ]
